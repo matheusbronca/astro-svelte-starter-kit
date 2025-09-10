@@ -1,0 +1,45 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+:root {
+  --color-primary: #f96743;
+  --color-base-100: #23272f;
+  --color-base-200: #1c1e22;
+  --color-base-300: #17191c;
+
+  /* Image reveal animation */
+  --reveal-transform: scale(1.02);
+  --reveal-transition: opacity 0.125s linear, transform 0.1s ease-out;
+  --reveal-filter: blur(20px);
+  /* Image reveal animation */
+}
+
+::selection {
+  background: --alpha(var(--color-primary) / 20%);
+}
+
+html {
+  overflow-y: scroll;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  width: 100%;
+}
+
+[data-img-blur] {
+  pointer-events: none;
+}
+
+[data-img-source] {
+  opacity: 0;
+  transform: var(--reveal-transform);
+  transition: var(--reveal-transition);
+}
+
+[data-img-source].loaded {
+  opacity: 1;
+  transform: scale(1);
+}

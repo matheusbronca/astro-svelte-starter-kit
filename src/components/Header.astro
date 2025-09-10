@@ -1,0 +1,28 @@
+---
+import { Icon } from "astro-icon/components";
+---
+
+<header class="w-full">
+  <div class="navbar bg-base-100 shadow-sm">
+    <div class="px-4 flex-1 flex items-center">
+      <a href="/#" class="btn btn-ghost text-xl">
+        <Icon name="logo" class="size-7 mr-1" />
+        <span>My cool app</span>
+      </a>
+    </div>
+    <div class="flex-none">
+      <ul class="menu menu-horizontal px-1">
+        <li><a href="/#">Example link</a></li>
+        <li>
+          <details>
+            <summary>Menu</summary>
+            <ul class="bg-base-100 rounded-t-none p-2">
+              <li><a href="/#">Home</a></li>
+              <li><a href="/#">Sign Up Form</a></li>
+            </ul>
+          </details>
+        </li>
+      </ul>
+    </div>
+  </div>
+</header>
